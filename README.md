@@ -73,6 +73,12 @@ cd ../../..
 pnpm build && pnpm inject
 ```
 
+## License
+
+Copyright (C) 2026 z6
+
+RobloxStudioRPC is free software under the [GNU General Public License](LICENSE), version 3 or later. You can use, change and share it, and versions you share have to stay open source under the same license. It comes without any warranty.
+
 ---
 
 *Human directed, made with Claude Sonnet 5.*
